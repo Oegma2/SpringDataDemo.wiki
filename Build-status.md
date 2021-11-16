@@ -1,1 +1,1 @@
-[![Maven Package](https://github.com/Oegma2/SpringDataDemo/actions/workflows/maven-publish.yml/badge.svg)](https://github.com/Oegma2/SpringDataDemo/actions/workflows/maven-publish.yml)
+[![Java CI with Maven](https://github.com/Oegma2/SpringDataDemo/actions/workflows/maven.yml/badge.svg)](https://github.com/Oegma2/SpringDataDemo/actions/workflows/maven.yml)
